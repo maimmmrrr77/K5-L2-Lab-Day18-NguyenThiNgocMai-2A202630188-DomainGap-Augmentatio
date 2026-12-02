@@ -1,0 +1,79 @@
+{
+  "name": "thu8",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Trộn 75 ảnh synthetic để tìm sự cân bằng giữa khả năng nhận diện car và person dựa trên kết quả thu2 và thu6.",
+    "real": 1,
+    "synth": {
+      "count": 75
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 75,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 75,
+  "labels": "3848400733a9",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 10,
+        "fp": 8,
+        "ap50": 42.8,
+        "recall": 30.3,
+        "precision": 55.6
+      },
+      "car": {
+        "support": 111,
+        "tp": 63,
+        "fp": 20,
+        "ap50": 61.0,
+        "recall": 56.8,
+        "precision": 75.9
+      },
+      "all": {
+        "support": 144,
+        "tp": 73,
+        "fp": 28,
+        "ap50": 51.9,
+        "recall": 50.7,
+        "precision": 72.3
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 99.6,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 95.5,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 0,
+        "ap50": 97.5,
+        "recall": 95.8,
+        "precision": 100.0
+      }
+    }
+  }
+}

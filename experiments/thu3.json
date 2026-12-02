@@ -1,0 +1,14 @@
+{
+  "note": "Giữ 100 ảnh synthetic và bổ sung lật ngang để đánh giá ảnh hưởng của augmentation đơn giản.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

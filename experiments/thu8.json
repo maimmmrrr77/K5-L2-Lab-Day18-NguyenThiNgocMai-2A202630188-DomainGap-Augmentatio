@@ -1,0 +1,12 @@
+{
+  "note": "Trộn 75 ảnh synthetic để tìm sự cân bằng giữa khả năng nhận diện car và person dựa trên kết quả thu2 và thu6.",
+  "real": 1,
+  "synth": {
+    "count": 75
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

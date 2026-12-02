@@ -1,0 +1,16 @@
+{
+  "note": "Sử dụng histogram style transfer trên ảnh synthetic để giảm khác biệt màu sắc giữa ảnh CARLA và ảnh thật.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "hist"
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

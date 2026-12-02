@@ -1,0 +1,12 @@
+{
+  "note": "Giảm số ảnh synthetic từ 100 xuống 50 để tìm tỷ lệ trộn phù hợp hơn với dữ liệu thật.",
+  "real": 1,
+  "synth": {
+    "count": 50
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

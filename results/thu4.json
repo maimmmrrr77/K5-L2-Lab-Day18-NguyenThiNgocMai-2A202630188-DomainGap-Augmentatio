@@ -1,0 +1,83 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Sử dụng histogram style transfer trên ảnh synthetic để giảm khác biệt màu sắc giữa ảnh CARLA và ảnh thật.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {},
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "hist"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "0",
+  "train_seconds": 71,
+  "labels": "3848400733a9",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 10,
+        "fp": 3,
+        "ap50": 45.8,
+        "recall": 30.3,
+        "precision": 76.9
+      },
+      "car": {
+        "support": 111,
+        "tp": 66,
+        "fp": 18,
+        "ap50": 65.6,
+        "recall": 59.5,
+        "precision": 78.6
+      },
+      "all": {
+        "support": 144,
+        "tp": 76,
+        "fp": 21,
+        "ap50": 55.7,
+        "recall": 52.8,
+        "precision": 78.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 2,
+        "ap50": 99.5,
+        "recall": 92.3,
+        "precision": 92.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 1,
+        "ap50": 98.7,
+        "recall": 95.5,
+        "precision": 95.5
+      },
+      "all": {
+        "support": 48,
+        "tp": 45,
+        "fp": 3,
+        "ap50": 99.1,
+        "recall": 93.8,
+        "precision": 93.8
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "note": "Tăng số lần lặp ảnh thật từ 1 lên 2 để cải thiện khả năng thích nghi với miền dữ liệu thực.",
+  "real": 2,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
